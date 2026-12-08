@@ -1,6 +1,6 @@
 ### Hi, I'm Julian (`Garo522`)
 
-Business Informatics student working at the intersection of **Data, AI Automation & Full-Stack Development**.
+Working at the intersection of **Data, AI Automation & Full-Stack Development**.
 
 - **Full-Stack & Cloud:** Production web and e-commerce systems (`Next.js`, `TypeScript`, `PostgreSQL`, `Docker`)
 - **Data & BI:** Relational database modeling, automated reporting pipelines and analytics (`Python`, `SQL`, `Power BI`)
